@@ -1,0 +1,140 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI, sans-serif;
+}
+
+body{
+    background:#eef2f7;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.container{
+    width:500px;
+    background:#fff;
+    padding:40px;
+    border-radius:25px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+.avatar{
+    width:120px;
+    height:120px;
+    margin:auto;
+    border-radius:50%;
+    background:#edf2ff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.avatar i{
+    font-size:55px;
+    color:#2563eb;
+}
+
+h1{
+    text-align:center;
+    margin-top:20px;
+    font-size:55px;
+    color:#0f172a;
+}
+
+.welcome{
+    text-align:center;
+    color:#6b7280;
+    margin:10px 0 30px;
+}
+
+label{
+    display:block;
+    font-size:20px;
+    font-weight:600;
+    margin-bottom:10px;
+}
+
+.input-box{
+    display:flex;
+    align-items:center;
+    border:2px solid #ff5d5d;
+    border-radius:15px;
+    padding:15px;
+}
+
+.input-box i{
+    color:#9ca3af;
+    font-size:22px;
+    margin-right:12px;
+}
+
+.input-box input{
+    width:100%;
+    border:none;
+    outline:none;
+    font-size:20px;
+}
+
+small{
+    display:block;
+    color:#ff3b3b;
+    margin:8px 0 25px;
+    font-size:18px;
+}
+
+.forgot{
+    text-align:right;
+    margin-bottom:25px;
+}
+
+.forgot a{
+    text-decoration:none;
+    color:#2563eb;
+    font-size:18px;
+}
+
+button{
+    width:100%;
+    border:none;
+    padding:18px;
+    border-radius:12px;
+    background:#2563eb;
+    color:white;
+    font-size:24px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1d4ed8;
+}
+
+.divider{
+    display:flex;
+    align-items:center;
+    margin:35px 0;
+}
+
+.divider span{
+    flex:1;
+    height:1px;
+    background:#d1d5db;
+}
+
+.divider p{
+    margin:0 15px;
+    color:#6b7280;
+}
+
+.signup{
+    text-align:center;
+    font-size:20px;
+}
+
+.signup a{
+    text-decoration:none;
+    color:#2563eb;
+    font-weight:bold;
+}
